@@ -2,6 +2,14 @@
 
 A full-stack freelance marketplace application where clients can post jobs and freelancers can submit bids. Built with the MERN stack.
 
+## Live Demo
+
+| Part                     | Live URL                                                                                   |
+| ------------------------ | ------------------------------------------------------------------------------------------ |
+| **Frontend (Vercel)**    | [https://gig-flow-platform-gamma.vercel.app/](https://gig-flow-platform-gamma.vercel.app/) |
+| **Backend API (Render)** | [https://gigflow-platform-sse5.onrender.com](https://gigflow-platform-sse5.onrender.com)   |
+
+
 ## Features
 
 ### Core Features
